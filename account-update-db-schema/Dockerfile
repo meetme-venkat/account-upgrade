@@ -8,7 +8,7 @@
 #     account-update-db-schema                        # default command: update
 # Other Liquibase commands work the same way, e.g. `... account-update-db-schema status --verbose`.
 
-FROM liquibase/liquibase:5.0.4-alpine
+FROM liquibase/liquibase:5.0.5-alpine
 
 # Liquibase 5 ships without JDBC drivers. Same PostgreSQL driver as the backend, pinned and verified.
 ARG POSTGRESQL_JDBC_VERSION=42.7.13
